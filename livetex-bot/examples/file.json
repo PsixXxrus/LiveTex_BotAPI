@@ -1,0 +1,9 @@
+{
+  "type": "VisitorFileSent",
+  "id": "fd738792-2703-4ee7-aef2-625ad8f88803",
+  "createdAt": "1780290002",
+  "channelId": "101",
+  "channelType": "demo",
+  "visitorId": "202",
+  "files": ["https://example.org/manual.pdf"]
+}

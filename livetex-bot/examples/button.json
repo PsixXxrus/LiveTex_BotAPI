@@ -1,0 +1,9 @@
+{
+  "type": "VisitorButtonPressed",
+  "id": "fd738792-2703-4ee7-aef2-625ad8f88802",
+  "createdAt": 1780290001,
+  "channelId": "101",
+  "channelType": "demo",
+  "visitorId": "202",
+  "payload": "operator"
+}
